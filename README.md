@@ -149,13 +149,12 @@ Fundamentos de métodos ágeis e do framework Scrum.
 
 <!-- ==================== LINGUAGENS ==================== -->
 
-## 📊 Linguagens mais utilizadas
+## 📊 Linguagens utilizadas nos meus projetos
 
 <div align="center">
-<img width="760" src="assets/languages.svg" alt="Distribuição das linguagens utilizadas nos meus projetos"/>
+  <img width="100%" src="https://raw.githubusercontent.com/duhnascimento1/duhnascimento1/main/assets/languages-neon.gif" alt="Linguagens utilizadas"/>
 </div>
 
-<img src="green_to_purple_divider.png" width="100%" height="3" alt=""/>
 
 <!-- ==================== GRÁFICO DE ATIVIDADE ==================== -->
 
