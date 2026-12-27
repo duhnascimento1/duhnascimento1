@@ -1,0 +1,39 @@
+
+name: Atualizar card de linguagens
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-languages:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Gerar card de linguagens
+        env:
+          LANGUAGES_TOKEN: ${{ secrets.LANGUAGES_TOKEN }}
+          INCLUDE_FORKS: 'false'
+        run: python scripts/generate_languages.py
+
+      - name: Salvar card atualizado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: atualizar card de linguagens"
+            git push
+          fi
