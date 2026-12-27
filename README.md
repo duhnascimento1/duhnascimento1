@@ -106,46 +106,20 @@ SELECT conhecimento,
 
 ## 🏆 Certificações
 
-<table>
-<tr>
-<td align="center" width="150">
-<img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/173288492" width="105" alt="Databricks Fundamentals"/>
-</td>
-<td>
-<strong>Databricks Fundamentals</strong><br>
-Databricks Academy<br><br>
-Fundamentos da plataforma Databricks, arquitetura Lakehouse e ecossistema de dados.
-</td>
-</tr>
-<tr>
-<td align="center" width="150">
-<img src="https://img.shields.io/badge/Six%20Sigma-Yellow%20Belt-EAB308?style=for-the-badge" alt="Six Sigma Yellow Belt"/>
-</td>
-<td>
-<strong>Six Sigma Yellow Belt</strong><br>
-6sigmastudy · Novembro de 2022<br><br>
-Código da credencial: <code>862267</code><br>
-Fundamentos de melhoria de processos e qualidade.
-</td>
-</tr>
-<tr>
-<td align="center" width="150">
-<img src="https://img.shields.io/badge/Scrum-Fundamentals-2563EB?style=for-the-badge" alt="Scrum Fundamentals"/>
-</td>
-<td>
-<strong>Scrum Fundamentals Certified</strong><br>
-VMEdu.com · Novembro de 2022<br><br>
-Código da credencial: <code>948745</code><br>
-Fundamentos de métodos ágeis e do framework Scrum.
-</td>
-</tr>
-</table>
+<div align="left">
 
-<p align="left">
-<a href="https://www.linkedin.com/in/eduardo-nascimento-85ba38131/details/certifications/">Ver certificações no LinkedIn</a>
-</p>
+<a href="https://www.linkedin.com/in/eduardo-nascimento-85ba38131/details/certifications/">
+<img src="https://img.shields.io/badge/Databricks-Fundamentals-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks Fundamentals"/>
+</a>
+<a href="https://www.linkedin.com/in/eduardo-nascimento-85ba38131/details/certifications/">
+<img src="https://img.shields.io/badge/Six_Sigma-Yellow_Belt-EAB308?style=for-the-badge&logoColor=white" alt="Six Sigma Yellow Belt"/>
+</a>
+<a href="https://www.linkedin.com/in/eduardo-nascimento-85ba38131/details/certifications/">
+<img src="https://img.shields.io/badge/Scrum-Fundamentals-2563EB?style=for-the-badge&logoColor=white" alt="Scrum Fundamentals Certified"/>
+</a>
 
-<img src="green_to_purple_divider.png" width="100%" height="3" alt=""/>
+</div>
+
 
 <!-- ==================== LINGUAGENS ==================== -->
 
